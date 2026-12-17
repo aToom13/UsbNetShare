@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">USB Net Share</string>
+    <string name="intro">Connect a data cable to your computer, then turn on USB tethering in Settings.</string>
+    <string name="usb">USB connection</string>
+    <string name="tethering">USB tethering</string>
+    <string name="network">Network</string>
+    <string name="connected">Connected</string>
+    <string name="disconnected">Disconnected</string>
+    <string name="unknown">Unknown</string>
+    <string name="active">Active</string>
+    <string name="inactive">Inactive</string>
+    <string name="usb_network">USB network detected</string>
+    <string name="wifi">Wi-Fi</string>
+    <string name="mobile">Mobile data</string>
+    <string name="ethernet">Ethernet</string>
+    <string name="vpn">VPN</string>
+    <string name="offline">Offline</string>
+    <string name="open_settings">Open USB Tethering Settings</string>
+    <string name="target">Settings target</string>
+    <string name="unavailable">No accessible settings screen found.</string>
+    <string name="add_tile">Add Quick Settings Tile</string>
+    <string name="tile">USB tethering</string>
+    <string name="tile_subtitle">Open settings</string>
+    <string name="manual_tile">Swipe down twice, tap Edit and drag USB tethering into Quick Settings.</string>
+    <string name="tile_added">Tile added</string>
+    <string name="tile_exists">Tile already added</string>
+    <string name="tile_declined">Tile not added</string>
+</resources>
